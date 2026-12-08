@@ -2,6 +2,8 @@
 
 A static marketing + recruitment website for **KAYITS & Co.** We offer end-to-end transcription, annotation, data collection, and audio/video recording services, and run a jobs board for freelance specialists.
 
+# Renamed git repo
+
 **Live:** https://kayits.org
 
 ## Overview
